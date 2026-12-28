@@ -1,0 +1,121 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: wayline 0.1.0\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Map"
+msgstr "地図"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Delete location"
+msgstr "場所を削除"
+
+msgid "Location name (e.g. School, Store)"
+msgstr "場所の名前（例：学校、コンビニ）"
+
+msgid "Add New Location"
+msgstr "新しい場所を追加"
+
+msgid "Coordinates"
+msgstr "座標"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Home"
+msgstr "自宅"
+
+msgid "Jeonju Hanok Village"
+msgstr "全州韓屋村"
+
+msgid "Search location (e.g. Jeonju Station)"
+msgstr "場所を検索（例：全州駅）"
+
+msgid "Animation"
+msgstr "アニメーション"
+
+msgid "Configure map transition effects when moving to a location."
+msgstr "場所へ移動する際の地図の切り替え効果を設定します。"
+
+msgid "Smooth Navigation"
+msgstr "スムーズな移動を使用"
+
+msgid "Disable to jump to locations immediately"
+msgstr "オフにすると即座に場所へ移動します"
+
+msgid "Duration (ms)"
+msgstr "移動時間 (ms)"
+
+msgid "Smaller values move faster"
+msgstr "小さいほど速く移動します"
+
+msgid "Startup Location"
+msgstr "起動時の位置"
+
+msgid "The initial map view shown when the app starts."
+msgstr "アプリ起動時に最初に表示される地図の位置です。"
+
+msgid "Default Zoom Level"
+msgstr "デフォルトのズームレベル"
+
+msgid "Save current map view as startup location"
+msgstr "現在の地図の表示を起動画面として保存"
+
+msgid "Currently saved"
+msgstr "現在保存済み"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Saved"
+msgstr "保存しました"
+
+msgid "Saved Locations"
+msgstr "保存された場所の管理"
+
+msgid "Open config and data folder"
+msgstr "設定とデータフォルダを開く"
+
+msgid "Reset all locations"
+msgstr "すべての場所をリセット"
+
+msgid "Delete all saved locations"
+msgstr "保存した場所をすべて削除します"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Changes take effect after restarting the app."
+msgstr "変更はアプリの再起動後に反映されます。"
+
+msgid "System Default"
+msgstr "システムデフォルト"
+
+msgid "Display Language"
+msgstr "表示言語"
+
+msgid "About"
+msgstr "情報"
+
+msgid "About Wayline"
+msgstr "Wayline について"
+
+msgid "Version, developers, and licenses"
+msgstr "バージョン、開発者、ライセンス情報"
+
+msgid "A simple GNOME-style map application built with Rust, GTK4, Libadwaita, and Libshumate."
+msgstr "Rust、GTK4、Libadwaita、Libshumate で作られたシンプルな GNOME スタイルの地図アプリです。"
+
+msgid "Map Data & Libraries"
+msgstr "地図データとライブラリ"

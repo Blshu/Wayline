@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Wayline
+Name[ko]=Wayline
+Name[ja]=Wayline
+Comment=A simple GNOME-style map application
+Comment[ko]=심플한 GNOME 스타일 지도 앱
+Comment[ja]=シンプルな GNOME スタイルの地図アプリ
+Exec=wayline
+Icon=com.blshu.wayline
+Terminal=false
+Type=Application
+Categories=Utility;Maps;GTK;GNOME;
+Keywords=map;navigation;location;wayline;
+StartupNotify=true

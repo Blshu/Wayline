@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.blshu.wayline</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <name>Wayline</name>
+  <summary>A simple GNOME-style map application</summary>
+  <summary xml:lang="ko">심플한 GNOME 스타일 지도 앱</summary>
+  <summary xml:lang="ja">シンプルな GNOME スタイルの地図アプリ</summary>
+
+  <description>
+    <p>Wayline is a lightweight map application built with Rust, GTK4, Libadwaita, and Libshumate.</p>
+    <p xml:lang="ko">Wayline은 Rust, GTK4, Libadwaita, Libshumate로 만든 가벼운 지도 앱입니다.</p>
+    <p xml:lang="ja">Wayline は Rust、GTK4、Libadwaita、Libshumate で作られた軽量な地図アプリです。</p>
+  </description>
+
+  <launchable type="desktop-id">com.blshu.wayline.desktop</launchable>
+
+  <url type="homepage">https://github.com/Blshu/wayline</url>
+  <url type="bugtracker">https://github.com/Blshu/wayline/issues</url>
+
+  <developer id="com.blshu">
+    <name>Blshu</name>
+  </developer>
+
+  <releases>
+    <release version="0.1.0" date="2026-12-28">
+      <description>
+        <p>Initial release with map view, search, pins, preferences, and multi-language support (EN/KO/JA).</p>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1" />
+</component>
