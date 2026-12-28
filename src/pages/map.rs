@@ -35,18 +35,7 @@ pub fn load_places() -> Vec<Place> {
             return places;
         }
     }
-    vec![
-        Place {
-            name: gettext("Home"),
-            lat: 35.8242,
-            lon: 127.1480,
-        },
-        Place {
-            name: gettext("Jeonju Hanok Village"),
-            lat: 35.8147,
-            lon: 127.1526,
-        },
-    ]
+    Vec::new()
 }
 
 pub fn save_places(places: &[Place]) {

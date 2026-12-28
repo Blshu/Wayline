@@ -29,7 +29,12 @@ fn init_i18n() {
     unsafe {
         setlocale(LocaleCategory::LcAll, "");
     }
-    let _ = bindtextdomain("wayline", "./locale"); // Flatpak 배포 시엔 /app/share/locale
+    let locale_dir = if std::env::var("FLATPAK_ID").is_ok() {
+        "/app/share/locale"
+    } else {
+        "./locale"
+    };
+    let _ = bindtextdomain("wayline", locale_dir);
     let _ = bind_textdomain_codeset("wayline", "UTF-8");
     let _ = textdomain("wayline");
 }

@@ -4,7 +4,7 @@ runtime-version: '47'
 sdk: org.gnome.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.rust-stable
-command: adw-practice
+command: wayline
 
 finish-args:
   - --share=ipc
@@ -23,18 +23,19 @@ modules:
     buildsystem: meson
     config-opts:
       - -Dgtk_doc=false
-      - -Dvector_renderer=true
+      - -Dvector_renderer=false
       - -Dsysprof=disabled
     sources:
       - type: archive
-        url: https://download.gnome.org/sources/libshumate/1.3/libshumate-1.3.0.tar.xz
+        url: https://download.gnome.org/sources/libshumate/1.3/libshumate-1.3.2.tar.xz
+        sha256: f8762bbc6e296d78be1f8422f56da4c40bc8d12afc7002a324172a9198eeed5c
 
   - name: wayline
     buildsystem: simple
     build-commands:
       - cargo --offline fetch --manifest-path Cargo.toml --verbose
       - cargo --offline build --release --verbose
-      - install -Dm755 target/release/adw-practice /app/bin/adw-practice
+      - install -Dm755 target/release/wayline /app/bin/wayline
       - install -Dm644 data/com.blshu.wayline.desktop /app/share/applications/com.blshu.wayline.desktop
       - install -Dm644 data/com.blshu.wayline.metainfo.xml /app/share/metainfo/com.blshu.wayline.metainfo.xml
       - install -Dm644 data/icons/hicolor/scalable/apps/com.blshu.wayline.svg /app/share/icons/hicolor/scalable/apps/com.blshu.wayline.svg
@@ -43,3 +44,4 @@ modules:
     sources:
       - type: dir
         path: .
+      - cargo-sources.json
